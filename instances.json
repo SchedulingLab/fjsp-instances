@@ -971,7 +971,7 @@
     "machines" : 10,
     "optimum" : null,
     "bounds" : {
-      "upper" : 1056,
+      "upper" : 1090,
       "lower" : 1085
     },
     "path" : "hurink/rdata/la27.txt"
